@@ -157,6 +157,7 @@ main { padding: 20px 0 32px; }
 .hours .time { font-variant-numeric: tabular-nums; font-weight: 600; white-space: nowrap; }
 .hours .note { display: block; font-size: .85rem; color: var(--muted); }
 .hours .closed-day { color: var(--muted); }
+.hours-note { color: var(--brand); font-weight: 500; }
 .hl-time { color: var(--warn); font-weight: 700; white-space: nowrap; }
 .hours tr.today th, .hours tr.today td { background: var(--brand-soft); }
 .hours tr.today th { border-radius: 10px 0 0 10px; }
