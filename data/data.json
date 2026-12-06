@@ -12,7 +12,7 @@
         {
           "from": "12:30",
           "to": "15:00",
-          "note": "pouze na objednání"
+          "note": "kojenecká poradna, prevence"
         }
       ]
     },
@@ -62,8 +62,9 @@
       ]
     }
   ],
-  "hoursNote": "Akutně nemocní prosím nejlépe dopoledne (v případě nutnosti krevního odběru, RTG vyšetření apod.). Poté následují kontroly a objednaní pacienti.",
+  "hoursNote": "Akutně nemocní prosím nejlépe dopoledne (9:00–11:00) (v případě nutnosti krevního odběru, RTG vyšetření apod.). Poté následují kontroly a objednaní pacienti.",
   "substitute": "MUDr. Alice Rottová, tel. +420 494 515 621",
+  "substitute2": "MUDr. Milena Hejnová, Solnice, tel. +420 494 522 222",
   "notices": [
     {
       "id": "n-kb4wbyxb",

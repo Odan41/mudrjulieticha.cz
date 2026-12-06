@@ -227,6 +227,11 @@
         'Zástup v nepřítomnosti',
         el('input', { type: 'text', value: state.substitute || '', maxlength: 300,
           oninput: function (e) { state.substitute = e.target.value; markDirty(); } })
+      ]),
+      el('label', { class: 'field' }, [
+        'Zástup v nepřítomnosti – další osoba',
+        el('input', { type: 'text', value: state.substitute2 || '', maxlength: 300,
+          oninput: function (e) { state.substitute2 = e.target.value; markDirty(); } })
       ])
     ]);
   }
@@ -366,6 +371,7 @@
         hours: hours,
         hoursNote: clean(src.hoursNote, 1000),
         substitute: clean(src.substitute, 300),
+        substitute2: clean(src.substitute2, 300),
         notices: notices
       }
     };

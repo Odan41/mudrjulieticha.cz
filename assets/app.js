@@ -121,7 +121,22 @@
     });
 
     var note = document.getElementById('hours-note');
-    if (note && data.hoursNote) { note.textContent = data.hoursNote; note.hidden = false; }
+    if (note && data.hoursNote) {
+      // Časové rozsahy (např. 9:00–11:00) zvýrazníme červeně
+      note.textContent = '';
+      data.hoursNote.split(/(\d{1,2}:\d{2}\s*[–-]\s*\d{1,2}:\d{2})/).forEach(function (part, i) {
+        if (!part) return;
+        if (i % 2) {
+          var hl = document.createElement('strong');
+          hl.className = 'hl-time';
+          hl.textContent = part;
+          note.appendChild(hl);
+        } else {
+          note.appendChild(document.createTextNode(part));
+        }
+      });
+      note.hidden = false;
+    }
   }
 
   function closureFor(data, iso) {
@@ -261,6 +276,8 @@
     renderStatus(data);
     var sub = document.getElementById('substitute');
     if (sub && data.substitute) sub.textContent = data.substitute;
+    var sub2 = document.getElementById('substitute2');
+    if (sub2 && data.substitute2) { sub2.textContent = data.substitute2; sub2.hidden = false; }
     var up = document.getElementById('updated');
     if (up && data.updated) up.textContent = 'Aktualizováno ' + fmtDate(String(data.updated).slice(0, 10));
     showPopup(data, now);
