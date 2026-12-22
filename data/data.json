@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T07:32:16.699Z",
+  "updated": "2026-12-22T08:54:56.585Z",
   "hours": [
     {
       "day": "Pondělí",
@@ -73,7 +73,7 @@
       "style": "warning",
       "active": true,
       "banner": true,
-      "popup": false,
+      "popup": true,
       "closed": false,
       "from": "",
       "to": ""
